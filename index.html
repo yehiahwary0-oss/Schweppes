@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SCHWEPPES — Premium Portfolio Experience</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300&family=Bebas+Neue&display=swap" rel="stylesheet">
+
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+
+  <!-- Scroll Progress -->
+  <div class="scroll-progress" id="scroll-progress"></div>
+
+  <!-- Preloader -->
+  <div id="preloader">
+    <div class="bubbles-container" id="bubbles"></div>
+    <div class="preloader-logo" data-text="SCHWEPPES">SCHWEPPES</div>
+    <div class="preloader-bar"></div>
+    <div class="preloader-sub">Premium Portfolio Experience</div>
+  </div>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="nav-logo">SCHWEPPES</div>
+    <ul class="nav-links">
+      <li><a href="#hero" data-nav="hero">Home</a></li>
+      <li><a href="#story" data-nav="story">Story</a></li>
+      <li><a href="#flavors" data-nav="flavors">Flavors</a></li>
+      <li><a href="#experience" data-nav="experience">Experience</a></li>
+    </ul>
+  </nav>
+
+  <!-- Floating Traveling Can -->
+  <img id="floating-can" src="pic/r.webp" alt="Schweppes Pomegranate">
+
+  <!-- ==================== HERO ==================== -->
+  <section id="hero">
+    <div class="hero-bg-text">SCHWEPPES</div>
+    <div class="section-glow" style="width:600px;height:600px;background:rgba(122,21,51,0.25);top:10%;left:10%"></div>
+    <div class="section-glow" style="width:400px;height:400px;background:rgba(196,56,90,0.1);bottom:10%;right:15%"></div>
+
+    <div class="hero-content">
+      <div class="hero-text-left">
+        <span class="hero-label">Est. 1783 · London</span>
+        <h1 class="hero-headline">Bold.<br><em>Refined.</em><br>Sparkling.</h1>
+        <p class="hero-desc">A symphony of flavors crafted for those who demand the extraordinary in every sip.</p>
+      </div>
+
+      <div class="hero-can-wrapper" id="hero-can-wrapper">
+        <img class="deco-pomegranate-half" src="pic/n.webp" alt="" id="deco-half">
+        <img class="deco-flying-pom" src="pic/q.webp" alt="" id="deco-flying">
+        <img class="deco-mint" src="pic/p.webp" alt="" id="deco-mint">
+        <img id="hero-can" src="pic/r.webp" alt="Schweppes Pomegranate">
+      </div>
+
+      <div class="hero-text-right">
+        <div class="hero-flavor-tag"><span></span>Pomegranate Collection</div>
+        <p class="hero-right-desc">An intoxicating blend of sun-ripened pomegranate with effervescent sparkle — the jewel of our premium collection.</p>
+        <div class="hero-btn-group">
+          <a href="#story" class="btn-primary">Explore</a>
+          <a href="#flavors" class="btn-secondary">Discover Flavors</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ==================== STORY ==================== -->
+  <section id="story">
+    <div class="section-glow" style="width:500px;height:500px;background:rgba(122,21,51,0.15);top:20%;right:0;transform:translateX(30%)"></div>
+    <div class="story-inner">
+      <div class="story-text" id="story-text">
+        <span class="story-overline">The Pomegranate Story</span>
+        <h2 class="story-headline" id="story-headline">Born from Ancient Orchards</h2>
+        <p class="story-body story-body-1">
+          Each Schweppes Pomegranate is crafted from the finest hand-selected fruit, capturing centuries of flavor heritage in a single sparkling moment. The deep ruby hue tells a story of sun, soil, and meticulous craftsmanship.
+        </p>
+        <p class="story-body story-body-2">
+          Our master blenders work with nature's most complex fruit — the pomegranate — transforming its intense, jewel-like seeds into an effervescent elixir of unmatched sophistication.
+        </p>
+        <div class="story-stat">
+          <div class="stat-item">
+            <span class="stat-num" data-target="240">0</span>
+            <span class="stat-label">Years of Heritage</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num" data-target="47">0</span>
+            <span class="stat-label">Countries</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num" data-target="1" data-suffix="st">0</span>
+            <span class="stat-label">Premium Tonic</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- بدل المربع الفارغ — حلقة SVG متحركة -->
+      <div class="story-visual">
+        <svg class="story-ring" viewBox="0 0 300 300" fill="none">
+          <circle cx="150" cy="150" r="130" stroke="rgba(196,56,90,0.08)" stroke-width="1"/>
+          <circle class="ring-anim ring-1" cx="150" cy="150" r="130" stroke="rgba(196,56,90,0.3)" stroke-width="1" stroke-dasharray="4 8"/>
+          <circle cx="150" cy="150" r="100" stroke="rgba(196,56,90,0.06)" stroke-width="1"/>
+          <circle class="ring-anim ring-2" cx="150" cy="150" r="100" stroke="rgba(196,56,90,0.2)" stroke-width="1" stroke-dasharray="2 12"/>
+          <circle cx="150" cy="150" r="70" stroke="rgba(196,56,90,0.04)" stroke-width="1"/>
+          <circle class="ring-anim ring-3" cx="150" cy="150" r="70" stroke="rgba(196,56,90,0.15)" stroke-width="1" stroke-dasharray="6 6"/>
+          <!-- نقطة مركزية -->
+          <circle cx="150" cy="150" r="4" fill="rgba(196,56,90,0.4)"/>
+          <circle cx="150" cy="150" r="8" stroke="rgba(196,56,90,0.15)" stroke-width="1" fill="none"/>
+        </svg>
+        <div class="story-visual-label">
+          <span>Scroll to follow the can</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FLAVORS ==================== -->
+  <section id="flavors">
+    <div class="section-glow" style="width:700px;height:700px;background:rgba(61,13,26,0.6);top:50%;left:50%;transform:translate(-50%,-50%)"></div>
+    <div class="flavors-header" id="flavors-header">
+      <span class="flavors-overline">Our Premium Collection</span>
+      <h2 class="flavors-title">Three<br>Masterpieces</h2>
+    </div>
+    <div class="flavors-grid">
+      <div class="flavor-card hero-card" id="card-pomegranate" data-flavor="pomegranate">
+        <div class="flavor-badge">Hero Flavor</div>
+        <img class="flavor-can" src="pic/r.webp" alt="Pomegranate">
+        <div class="flavor-name">Pomegranate</div>
+        <p class="flavor-desc">Bold, deep, and intoxicating — the crown jewel of the Schweppes premium line.</p>
+        <button class="flavor-btn" data-modal="pomegranate">Discover</button>
+      </div>
+      <div class="flavor-card" id="card-peach" data-flavor="peach">
+        <img class="flavor-can" src="pic/c.webp" alt="Peach">
+        <div class="flavor-name">Peach</div>
+        <p class="flavor-desc">Sun-kissed and velvety smooth — summer's finest transformed into sparkling elegance.</p>
+        <button class="flavor-btn" data-modal="peach">Discover</button>
+      </div>
+      <div class="flavor-card" id="card-pineapple" data-flavor="pineapple">
+        <img class="flavor-can" src="pic/a.webp" alt="Pineapple">
+        <div class="flavor-name">Pineapple</div>
+        <p class="flavor-desc">Tropical brilliance meets refined effervescence — a golden adventure in every sip.</p>
+        <button class="flavor-btn" data-modal="pineapple">Discover</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== EXPERIENCE ==================== -->
+  <section id="experience">
+    <div class="section-glow" style="width:400px;height:400px;background:rgba(78,205,196,0.04);top:0;right:10%"></div>
+    <div class="exp-inner">
+      <div class="exp-header">
+        <div class="exp-title-block" id="exp-title">
+          <span class="exp-overline">The Schweppes Difference</span>
+          <h2 class="exp-title">Crafted<br>Refreshment</h2>
+        </div>
+        <p class="exp-subtitle" id="exp-sub">Every detail of the Schweppes experience is engineered to elevate — from the first hiss of carbonation to the lasting finish.</p>
+      </div>
+      <div class="exp-grid">
+        <div class="exp-card" id="ec1">
+          <span class="exp-card-num">01</span>
+          <div class="exp-card-icon">✦</div>
+          <div class="exp-card-title">Premium Sourcing</div>
+          <p class="exp-card-text">Hand-selected ingredients from heritage orchards, where terroir shapes the character of every drop.</p>
+        </div>
+        <div class="exp-card" id="ec2">
+          <span class="exp-card-num">02</span>
+          <div class="exp-card-icon">◈</div>
+          <div class="exp-card-title">Precision Carbonation</div>
+          <p class="exp-card-text">Our proprietary bubble architecture creates the perfect effervescence — fine, persistent, exquisite.</p>
+        </div>
+        <div class="exp-card exp-big-stat" id="ec3">
+          <span class="exp-card-num" style="position:relative;top:auto;right:auto">02B+</span>
+          <div class="exp-big-text">
+            <div class="exp-card-title">Bottles enjoyed worldwide every year — a testament to timeless taste.</div>
+            <p class="exp-card-text">Since 1783, Schweppes has been the benchmark for premium sparkling beverages, trusted across 47 countries by those with discerning palates.</p>
+          </div>
+        </div>
+        <div class="exp-card" id="ec4">
+          <span class="exp-card-num">03</span>
+          <div class="exp-card-icon">◉</div>
+          <div class="exp-card-title">Artisan Blending</div>
+          <p class="exp-card-text">Master blenders with decades of expertise balance sweetness, acidity, and sparkle in perfect harmony.</p>
+        </div>
+        <div class="exp-card" id="ec5">
+          <span class="exp-card-num">04</span>
+          <div class="exp-card-icon">✿</div>
+          <div class="exp-card-title">Sustainable Luxury</div>
+          <p class="exp-card-text">Responsible sourcing and eco-conscious production — because true luxury cares for its origins.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FLAVOR MODAL ==================== -->
+  <div class="modal-overlay" id="modal-overlay">
+    <div class="modal-content" id="modal-content">
+      <button class="modal-close" id="modal-close">✕</button>
+      <img class="modal-img" id="modal-img" src="" alt="">
+      <h3 class="modal-title" id="modal-title"></h3>
+      <p class="modal-desc" id="modal-desc"></p>
+      <div class="modal-details" id="modal-details"></div>
+    </div>
+  </div>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer>
+    <span class="footer-logo">SCHWEPPES</span>
+    <p class="footer-by">Crafted by <strong>Yahya Al-sulami 🦅</strong></p>
+    <div class="footer-links">
+      <a href="https://www.instagram.com/yahya_alsulami515?igsh=MWY4enBuMXNpaTRycA%3D%3D&utm_source=qr" class="footer-link">Instagram</a>
+      <div class="footer-divider"></div>
+      <a href="mailto:yehiahwary515@gmail.com" class="footer-link">Email</a>
+      <div class="footer-divider"></div>
+      <a href="#hero" class="footer-link">Back to Top</a>
+    </div>
+    <p class="footer-copy">© 2025 Schweppes Portfolio Experience · All Rights Reserved</p>
+  </footer>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+</html>
